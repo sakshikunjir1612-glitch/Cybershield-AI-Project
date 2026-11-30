@@ -1,0 +1,501 @@
+Age,Gender,Payment_Method,Monthly_Transactions,Monthly_Amount,Internet_Access,Smartphone_User,Usage_Level
+56,Male,UPI,66,27160,Yes,Yes,Low
+46,Male,Debit Card,92,5584,Yes,Yes,Low
+32,Male,Credit Card,94,17161,No,No,High
+60,Male,Net Banking,38,14007,Yes,Yes,Medium
+25,Male,Debit Card,51,7559,No,Yes,Medium
+38,Female,Credit Card,63,18771,No,Yes,High
+56,Male,Credit Card,4,46039,No,No,Low
+36,Male,Net Banking,1,7991,No,No,Low
+40,Male,UPI,8,47795,Yes,Yes,Medium
+28,Female,UPI,29,15359,Yes,Yes,Low
+28,Female,Debit Card,55,8573,Yes,No,High
+41,Male,Net Banking,3,9577,Yes,No,High
+53,Female,UPI,32,21453,Yes,No,Medium
+57,Male,Net Banking,10,11883,Yes,No,High
+41,Male,UPI,74,49646,Yes,No,High
+20,Female,Credit Card,83,2853,No,No,Medium
+39,Male,UPI,34,24321,Yes,No,High
+19,Female,Net Banking,97,38067,Yes,No,High
+41,Female,Credit Card,87,25360,No,No,High
+61,Male,Credit Card,55,21695,Yes,Yes,Low
+47,Male,Credit Card,92,12439,Yes,Yes,Medium
+55,Female,Net Banking,32,25838,No,Yes,Medium
+19,Male,Debit Card,50,22230,Yes,No,Medium
+38,Male,Debit Card,7,21927,Yes,Yes,Low
+50,Male,Debit Card,93,35696,Yes,No,Low
+29,Female,Net Banking,8,27583,No,No,Medium
+39,Female,Credit Card,65,22010,Yes,Yes,Low
+61,Male,Debit Card,57,44564,Yes,No,Medium
+42,Female,Net Banking,67,8313,No,Yes,Low
+44,Female,Debit Card,88,32098,Yes,Yes,High
+59,Female,UPI,87,47682,No,Yes,High
+45,Female,Debit Card,59,28070,No,No,Medium
+33,Female,Debit Card,72,27582,Yes,Yes,Low
+32,Male,Credit Card,54,29741,No,No,Low
+64,Male,Net Banking,67,31178,No,Yes,High
+61,Male,Credit Card,51,45069,Yes,Yes,High
+20,Female,Credit Card,97,12245,No,Yes,Low
+54,Female,Credit Card,92,26529,No,No,Low
+24,Male,Credit Card,8,13525,Yes,No,Low
+38,Female,Credit Card,34,36624,Yes,No,Low
+26,Male,Debit Card,35,14788,Yes,Yes,Low
+56,Male,Credit Card,96,24150,No,Yes,Low
+35,Male,Credit Card,88,7040,Yes,No,Medium
+21,Female,Net Banking,78,32732,No,No,Low
+42,Female,UPI,32,16922,No,No,High
+31,Male,Debit Card,46,3842,No,No,Medium
+26,Male,Debit Card,16,42346,No,No,Low
+43,Male,Debit Card,68,36112,No,No,High
+19,Male,Credit Card,37,10896,No,Yes,Medium
+37,Female,Credit Card,54,17982,No,No,High
+45,Female,Credit Card,85,23911,Yes,Yes,Low
+64,Male,Net Banking,14,47266,Yes,Yes,Low
+24,Male,UPI,95,13761,No,No,Low
+61,Female,Credit Card,55,3593,No,No,Low
+25,Female,UPI,48,12222,Yes,Yes,Medium
+64,Male,Net Banking,82,22542,No,No,Medium
+52,Male,Debit Card,7,44913,Yes,No,High
+31,Male,Credit Card,74,48351,Yes,Yes,Low
+34,Female,UPI,7,28587,Yes,Yes,High
+53,Female,UPI,33,32847,No,Yes,Medium
+57,Female,Credit Card,23,34256,No,No,Low
+21,Male,Debit Card,85,39714,Yes,Yes,Low
+19,Male,Debit Card,19,16835,Yes,No,Medium
+23,Female,Debit Card,19,29102,Yes,Yes,Medium
+59,Female,Net Banking,36,49401,Yes,Yes,Medium
+21,Male,UPI,29,34950,Yes,Yes,Medium
+46,Female,UPI,60,32696,No,No,Medium
+35,Female,UPI,82,6126,Yes,No,Low
+43,Male,Net Banking,2,7924,No,Yes,Medium
+61,Female,UPI,1,13357,Yes,Yes,Low
+51,Male,Net Banking,47,45423,No,Yes,Low
+27,Male,Debit Card,69,20482,No,No,Medium
+53,Male,Credit Card,20,11925,No,Yes,Medium
+31,Male,UPI,11,2480,No,No,Low
+48,Male,UPI,2,48790,No,Yes,Medium
+32,Male,Debit Card,67,26931,No,Yes,Medium
+25,Male,Credit Card,87,19940,Yes,Yes,Medium
+31,Female,Net Banking,12,42252,No,Yes,High
+40,Male,Credit Card,20,17675,Yes,Yes,Low
+57,Male,Debit Card,5,49151,No,Yes,High
+38,Female,Debit Card,37,26885,No,No,Medium
+33,Female,Credit Card,38,38658,Yes,Yes,High
+62,Female,Net Banking,94,23519,No,No,Medium
+35,Male,Net Banking,9,19139,Yes,Yes,High
+64,Female,UPI,98,20494,Yes,Yes,Medium
+41,Male,Net Banking,53,34875,Yes,No,High
+43,Male,Credit Card,44,22063,Yes,Yes,High
+42,Male,Debit Card,99,39841,No,No,High
+62,Male,UPI,86,6276,No,No,Low
+58,Female,UPI,24,36944,Yes,Yes,High
+46,Female,Debit Card,81,3880,No,No,Low
+32,Male,Net Banking,74,9211,No,No,Medium
+62,Male,Debit Card,30,9282,Yes,Yes,High
+18,Male,Net Banking,59,17934,No,No,Medium
+42,Female,Debit Card,87,47265,Yes,Yes,Medium
+24,Male,Credit Card,96,20517,Yes,Yes,High
+26,Male,Net Banking,81,31207,No,Yes,Low
+41,Female,Credit Card,81,39610,No,Yes,High
+18,Female,UPI,14,17843,No,No,Medium
+61,Male,Debit Card,9,39327,Yes,Yes,Medium
+25,Female,UPI,40,42152,Yes,Yes,High
+41,Female,UPI,66,6155,No,No,Low
+28,Male,UPI,25,45359,No,Yes,Low
+34,Female,UPI,73,15751,No,Yes,Medium
+25,Male,Debit Card,22,1026,No,No,Medium
+52,Female,UPI,4,3724,Yes,No,Low
+52,Male,Debit Card,26,48337,No,No,High
+50,Male,Debit Card,58,12036,Yes,No,Medium
+22,Male,Credit Card,29,29041,Yes,No,Low
+59,Female,Net Banking,98,14047,No,No,Medium
+56,Male,Net Banking,87,35031,No,No,High
+58,Female,Debit Card,37,9212,No,Yes,Low
+45,Male,Credit Card,75,39065,Yes,No,Medium
+24,Male,Debit Card,70,9708,No,No,High
+26,Female,Debit Card,18,5609,No,No,Medium
+25,Male,Debit Card,85,49768,Yes,Yes,High
+29,Male,Credit Card,42,35701,No,Yes,High
+51,Female,Net Banking,41,17467,Yes,No,Low
+50,Male,Credit Card,38,30259,No,No,High
+40,Male,UPI,34,20672,Yes,No,Medium
+41,Male,Credit Card,17,37435,No,Yes,High
+54,Male,Credit Card,37,27089,No,Yes,High
+52,Female,Credit Card,25,30515,Yes,No,Low
+61,Female,Credit Card,76,29509,Yes,Yes,High
+57,Male,Net Banking,87,18273,No,No,High
+39,Female,UPI,86,41625,Yes,Yes,Medium
+44,Male,Net Banking,85,26643,Yes,Yes,Low
+52,Female,Net Banking,27,6654,Yes,No,Low
+18,Male,Credit Card,57,22304,Yes,No,Low
+52,Male,Debit Card,31,42188,No,No,High
+54,Male,Debit Card,6,21081,No,No,Low
+64,Male,Net Banking,91,30587,Yes,Yes,High
+31,Male,Net Banking,40,33481,Yes,Yes,High
+20,Male,Credit Card,98,4262,Yes,Yes,Medium
+18,Female,Net Banking,12,46667,Yes,No,Medium
+22,Male,Credit Card,53,10268,No,Yes,Medium
+43,Female,Debit Card,71,43908,No,No,Medium
+31,Male,Debit Card,10,39999,Yes,Yes,Medium
+56,Female,UPI,45,39059,Yes,No,High
+44,Female,Debit Card,17,49090,Yes,No,High
+26,Female,Net Banking,26,9283,No,Yes,Low
+32,Male,Debit Card,85,46889,Yes,No,High
+32,Male,Credit Card,92,30281,No,No,High
+43,Female,Debit Card,62,31311,Yes,Yes,Medium
+59,Male,UPI,46,49287,No,No,High
+30,Female,Debit Card,64,35988,Yes,No,Medium
+49,Male,Credit Card,2,9405,No,No,Low
+56,Female,Credit Card,54,9627,Yes,Yes,Low
+49,Female,Net Banking,65,22931,Yes,Yes,High
+21,Male,Debit Card,51,49653,Yes,No,Low
+47,Female,Credit Card,53,6868,No,Yes,High
+54,Male,UPI,36,27924,Yes,No,Low
+40,Female,Net Banking,26,47324,No,No,Medium
+56,Female,UPI,29,45504,No,No,Medium
+62,Male,Debit Card,21,18833,Yes,No,Medium
+32,Male,Debit Card,11,23616,Yes,No,Medium
+60,Male,Debit Card,40,47719,Yes,Yes,High
+46,Female,Net Banking,11,43701,No,No,Low
+53,Male,Credit Card,36,16025,Yes,Yes,High
+30,Female,Net Banking,59,23898,No,Yes,Medium
+49,Female,UPI,39,33357,No,No,High
+24,Male,Net Banking,99,10861,Yes,No,Low
+39,Male,UPI,54,16869,Yes,Yes,High
+45,Female,Net Banking,98,3541,Yes,Yes,Low
+19,Female,Credit Card,55,605,Yes,Yes,High
+59,Male,UPI,24,9578,Yes,No,Low
+62,Male,Debit Card,22,25503,Yes,Yes,Low
+23,Male,Debit Card,69,6590,No,No,Medium
+45,Male,Net Banking,56,39350,No,No,Low
+45,Male,Debit Card,33,2425,No,No,Medium
+61,Female,UPI,36,18940,Yes,Yes,Medium
+61,Female,Debit Card,20,40185,No,No,Medium
+37,Female,Credit Card,83,26515,No,No,High
+47,Female,Credit Card,99,33820,No,No,High
+28,Male,Net Banking,81,25791,No,No,High
+45,Male,UPI,62,37179,No,No,High
+42,Male,Credit Card,98,26789,Yes,Yes,Low
+56,Female,Credit Card,73,3889,Yes,No,Low
+50,Female,UPI,26,26183,No,No,High
+18,Male,Debit Card,66,14129,No,Yes,Low
+44,Male,Debit Card,73,25326,No,No,Low
+30,Female,Net Banking,73,35698,Yes,Yes,Medium
+58,Female,Debit Card,40,27130,Yes,No,Medium
+20,Male,UPI,17,33726,No,Yes,Medium
+56,Male,Credit Card,1,46663,Yes,Yes,Medium
+23,Female,Debit Card,89,33475,Yes,No,Low
+25,Male,Net Banking,61,1399,No,No,High
+44,Male,Debit Card,43,12153,Yes,No,Low
+26,Male,UPI,42,28461,Yes,Yes,Low
+54,Female,Net Banking,25,16905,No,Yes,Low
+50,Female,Debit Card,39,9101,Yes,Yes,Medium
+59,Female,Net Banking,35,34162,Yes,No,Medium
+61,Female,UPI,3,33782,No,Yes,Medium
+41,Female,Credit Card,44,21788,Yes,Yes,High
+32,Female,UPI,51,30045,Yes,No,Low
+49,Female,UPI,94,37377,No,Yes,High
+49,Male,UPI,98,46526,No,Yes,Medium
+41,Male,UPI,12,15813,No,No,High
+58,Male,Credit Card,19,15849,Yes,Yes,Low
+29,Male,Credit Card,44,7679,No,No,Low
+56,Male,Net Banking,59,10826,Yes,No,Medium
+19,Male,Debit Card,49,45055,No,No,Medium
+20,Male,Credit Card,61,2060,Yes,No,High
+54,Female,Credit Card,17,14112,No,No,Medium
+34,Female,Debit Card,74,18150,No,Yes,Medium
+19,Male,Credit Card,57,27245,No,Yes,Low
+19,Male,UPI,55,32390,No,No,Medium
+45,Female,UPI,47,20522,Yes,No,Medium
+40,Male,Debit Card,12,5280,No,Yes,Low
+54,Male,Net Banking,62,18811,No,No,Low
+49,Female,Net Banking,80,28880,Yes,No,High
+50,Male,Debit Card,88,45162,No,No,Medium
+18,Female,Debit Card,83,2856,Yes,Yes,Low
+36,Male,UPI,8,5290,No,Yes,High
+19,Female,Net Banking,95,27411,No,No,High
+61,Female,Credit Card,21,49958,No,No,Medium
+43,Female,UPI,81,24863,Yes,Yes,Medium
+49,Male,Debit Card,87,20549,No,Yes,High
+23,Female,Net Banking,80,10681,No,No,Low
+49,Male,Credit Card,70,40325,No,No,High
+21,Male,Credit Card,72,16582,Yes,Yes,Medium
+28,Male,UPI,25,1161,Yes,Yes,Low
+34,Male,Net Banking,82,37912,No,Yes,Low
+55,Female,Net Banking,89,48979,Yes,No,High
+41,Female,Debit Card,12,3420,No,Yes,Medium
+22,Male,Net Banking,15,26158,No,No,High
+51,Male,Net Banking,59,49270,No,Yes,High
+23,Female,UPI,26,14525,No,Yes,High
+39,Male,Net Banking,26,9446,No,Yes,Low
+28,Female,Credit Card,47,29206,No,Yes,Low
+33,Male,UPI,32,46000,No,No,Medium
+50,Male,UPI,10,39504,Yes,No,Medium
+26,Female,Debit Card,16,16809,Yes,Yes,High
+23,Male,Net Banking,71,46786,Yes,No,High
+33,Female,Debit Card,17,33620,Yes,Yes,High
+46,Male,Credit Card,23,30527,Yes,Yes,Medium
+20,Male,UPI,26,7505,Yes,Yes,Low
+37,Male,UPI,85,47304,Yes,Yes,Low
+53,Female,UPI,86,49810,No,No,High
+36,Male,Credit Card,7,1456,No,Yes,High
+43,Male,Credit Card,14,35339,No,Yes,High
+20,Male,Debit Card,79,9095,No,No,High
+36,Male,Debit Card,7,48408,Yes,Yes,Medium
+37,Female,Debit Card,9,13303,Yes,Yes,Low
+49,Female,Net Banking,48,26463,No,Yes,High
+24,Male,UPI,72,36721,No,No,Medium
+58,Female,UPI,59,39943,Yes,Yes,High
+50,Male,Debit Card,87,34223,No,No,High
+57,Male,UPI,93,39563,No,Yes,Low
+56,Male,Debit Card,82,49189,No,Yes,High
+35,Female,Net Banking,95,15782,No,No,Low
+57,Female,Net Banking,94,5203,Yes,Yes,Low
+18,Female,Credit Card,39,7063,No,Yes,Low
+28,Female,Net Banking,99,26349,No,No,Medium
+45,Female,Debit Card,18,32360,Yes,No,Medium
+42,Female,Net Banking,59,32085,Yes,No,Low
+40,Female,Credit Card,17,22515,No,No,High
+48,Female,UPI,14,12503,Yes,No,Low
+47,Female,Debit Card,31,44085,No,Yes,High
+59,Male,UPI,24,27458,No,No,Low
+52,Female,Credit Card,99,26517,Yes,Yes,High
+24,Female,Credit Card,60,11671,No,Yes,Medium
+33,Female,Credit Card,45,45850,No,Yes,High
+43,Female,UPI,98,12701,No,No,Low
+19,Female,UPI,3,29926,No,No,Medium
+18,Female,UPI,37,18278,Yes,Yes,High
+29,Female,UPI,43,45741,Yes,No,High
+22,Female,Credit Card,40,42729,No,No,High
+54,Female,Credit Card,90,21616,Yes,No,High
+49,Female,Debit Card,55,48864,No,No,High
+26,Female,Debit Card,87,33797,No,Yes,Medium
+58,Male,UPI,39,19842,No,Yes,Medium
+52,Male,Net Banking,15,27990,No,No,Medium
+36,Female,Net Banking,4,20475,No,Yes,Medium
+33,Female,Credit Card,93,27223,Yes,No,Low
+20,Male,Credit Card,86,23779,No,No,Medium
+37,Female,Credit Card,25,13265,Yes,Yes,High
+41,Male,Debit Card,13,47178,Yes,Yes,High
+50,Male,Debit Card,82,12061,No,Yes,Medium
+41,Male,Credit Card,33,42399,No,No,High
+28,Male,Credit Card,16,1025,No,Yes,Medium
+25,Male,Credit Card,42,23361,No,No,High
+53,Female,Net Banking,66,49653,No,Yes,Low
+55,Male,Debit Card,55,33642,Yes,Yes,Low
+57,Female,Net Banking,99,27416,No,No,Medium
+37,Female,Net Banking,42,45465,No,No,Medium
+52,Male,Credit Card,34,5148,Yes,No,Medium
+42,Male,Credit Card,30,35633,Yes,No,High
+52,Female,UPI,13,31023,No,No,Medium
+42,Male,UPI,13,29552,Yes,No,Low
+46,Male,Net Banking,18,34914,No,No,High
+35,Female,Debit Card,32,33281,Yes,No,Medium
+63,Female,Credit Card,96,5099,Yes,Yes,High
+35,Male,Credit Card,99,35546,No,No,High
+19,Female,Net Banking,39,47564,Yes,No,Medium
+52,Male,UPI,46,36423,Yes,Yes,High
+33,Male,Debit Card,29,41589,Yes,No,Low
+58,Male,UPI,62,4314,Yes,Yes,Low
+53,Female,UPI,93,46393,Yes,Yes,High
+50,Female,UPI,62,36484,Yes,No,Medium
+21,Female,UPI,57,27116,No,Yes,High
+50,Female,Credit Card,16,2613,No,No,Low
+31,Female,Credit Card,56,43506,Yes,Yes,High
+38,Male,UPI,10,14260,No,Yes,High
+37,Male,Debit Card,30,22427,No,Yes,Low
+25,Male,Net Banking,25,21439,No,No,High
+24,Male,Debit Card,84,32919,Yes,No,High
+20,Female,Debit Card,5,13088,No,Yes,Medium
+34,Male,Debit Card,65,36642,Yes,Yes,Medium
+50,Female,UPI,94,39698,No,No,Low
+29,Male,Credit Card,49,45238,Yes,No,Low
+39,Female,Debit Card,3,33897,Yes,Yes,Low
+39,Female,UPI,45,17153,No,Yes,Medium
+63,Male,Debit Card,14,11331,No,No,Low
+47,Male,Debit Card,30,6224,Yes,No,Low
+55,Male,UPI,68,11583,No,No,Low
+55,Male,Credit Card,18,46417,No,No,Medium
+62,Female,Credit Card,62,20316,No,No,High
+25,Male,Net Banking,37,42740,Yes,Yes,Low
+44,Male,UPI,25,6776,Yes,No,High
+44,Female,Net Banking,48,48903,No,Yes,Low
+51,Male,Net Banking,65,39163,No,No,High
+38,Male,Net Banking,53,14494,No,Yes,Medium
+47,Male,Credit Card,79,23999,Yes,No,Medium
+50,Male,UPI,73,23540,Yes,No,Low
+45,Male,Net Banking,15,43820,No,Yes,High
+64,Female,UPI,49,17459,No,Yes,Medium
+50,Male,UPI,88,6599,No,No,Low
+22,Male,Credit Card,68,42767,No,No,Low
+36,Male,Net Banking,12,20076,No,No,Medium
+21,Male,Net Banking,59,36446,No,No,Medium
+52,Male,UPI,37,6616,Yes,No,Low
+34,Female,Debit Card,61,16063,No,Yes,High
+61,Male,Credit Card,43,27288,Yes,Yes,High
+45,Female,Credit Card,70,27428,No,No,High
+47,Female,Credit Card,39,36836,No,Yes,Low
+46,Male,Credit Card,56,10347,Yes,Yes,Medium
+63,Male,Net Banking,63,26655,Yes,Yes,Low
+23,Male,Net Banking,46,14635,Yes,No,Medium
+52,Male,Debit Card,88,18274,Yes,Yes,High
+58,Female,Credit Card,11,2242,No,No,High
+54,Male,Credit Card,62,18809,Yes,Yes,Medium
+41,Male,UPI,77,1119,No,No,Medium
+46,Male,Net Banking,98,18158,Yes,Yes,Low
+63,Male,Credit Card,25,35207,No,No,High
+48,Male,Debit Card,71,20837,No,No,Low
+52,Male,Debit Card,52,16501,No,Yes,Low
+50,Female,Net Banking,4,1468,No,No,Low
+38,Female,Debit Card,59,48114,No,No,High
+49,Male,Debit Card,72,26392,No,No,Low
+40,Male,Net Banking,20,26119,Yes,No,Low
+50,Male,Credit Card,93,781,No,No,Low
+20,Female,Credit Card,63,27920,Yes,No,Low
+35,Male,Debit Card,54,15860,Yes,No,Low
+42,Female,Debit Card,74,39530,No,No,Low
+59,Male,Credit Card,98,1558,Yes,Yes,High
+48,Male,Net Banking,57,21177,No,Yes,Low
+20,Male,Debit Card,90,11224,Yes,No,Medium
+57,Male,UPI,41,28904,No,No,Low
+63,Female,Net Banking,3,38446,Yes,Yes,Low
+41,Female,Debit Card,6,40248,No,Yes,High
+49,Male,Debit Card,5,30356,No,Yes,High
+64,Male,UPI,5,9700,No,No,Medium
+39,Female,UPI,54,34497,No,Yes,Medium
+40,Female,Credit Card,47,26111,Yes,No,High
+19,Female,Net Banking,87,41735,No,No,High
+44,Female,Net Banking,49,35557,Yes,Yes,Low
+59,Male,Credit Card,9,1739,Yes,No,High
+19,Female,Net Banking,99,38638,Yes,No,Medium
+43,Male,Net Banking,20,49438,No,No,Low
+34,Female,Net Banking,61,625,Yes,No,Medium
+57,Female,Net Banking,35,45772,Yes,Yes,Low
+50,Female,Net Banking,50,24357,Yes,Yes,High
+26,Female,UPI,82,15898,No,No,Medium
+60,Female,Net Banking,62,7138,No,No,Low
+56,Male,UPI,17,7070,Yes,Yes,Low
+46,Male,Net Banking,88,3749,No,No,High
+59,Female,Credit Card,3,9610,No,Yes,High
+43,Female,Debit Card,32,40863,Yes,No,High
+52,Male,UPI,99,14105,Yes,No,Medium
+42,Female,Net Banking,13,12615,No,Yes,Low
+41,Female,Credit Card,89,39562,Yes,Yes,High
+30,Male,Debit Card,73,23411,No,Yes,Medium
+24,Female,UPI,68,39025,No,Yes,Medium
+53,Female,Debit Card,14,33056,No,No,Medium
+62,Male,Credit Card,98,13095,No,Yes,High
+37,Male,UPI,11,2469,No,No,High
+18,Male,Debit Card,56,44253,No,Yes,Low
+25,Female,Net Banking,67,17775,Yes,Yes,Low
+63,Male,UPI,92,4970,Yes,No,High
+33,Male,Debit Card,29,10725,No,Yes,Medium
+31,Male,Credit Card,9,42824,No,Yes,Medium
+29,Male,Credit Card,67,42474,No,Yes,Medium
+40,Male,UPI,25,43259,Yes,Yes,Low
+32,Male,Debit Card,98,23696,No,No,Medium
+45,Female,UPI,76,40787,Yes,No,Low
+51,Female,UPI,42,14169,No,Yes,Low
+19,Male,Debit Card,9,37880,No,Yes,Medium
+49,Male,Debit Card,79,45641,Yes,Yes,Medium
+40,Male,Net Banking,40,48820,Yes,No,High
+39,Female,Debit Card,25,47914,No,No,High
+42,Female,Credit Card,5,38506,No,No,Medium
+39,Female,UPI,11,16077,No,No,Low
+39,Female,UPI,59,22973,Yes,Yes,Low
+59,Female,Credit Card,98,29125,Yes,Yes,Low
+23,Female,Debit Card,88,16004,Yes,Yes,Low
+32,Female,Credit Card,79,24589,Yes,No,Low
+60,Female,Credit Card,38,36987,Yes,Yes,High
+54,Female,Net Banking,72,802,Yes,No,Medium
+50,Male,Credit Card,5,31963,No,No,High
+25,Male,UPI,48,45412,No,Yes,Low
+61,Male,Credit Card,90,29759,Yes,Yes,Low
+61,Male,UPI,18,43323,No,Yes,Low
+22,Female,UPI,70,37708,No,No,Low
+56,Female,UPI,37,31159,Yes,No,Medium
+21,Male,Debit Card,60,36340,No,Yes,Low
+23,Female,Net Banking,48,32390,Yes,Yes,Medium
+62,Male,UPI,77,14098,Yes,No,Low
+49,Female,UPI,28,47555,No,Yes,Medium
+47,Male,Debit Card,69,47233,Yes,No,High
+64,Female,UPI,77,20008,Yes,No,Low
+52,Female,Credit Card,81,42787,Yes,Yes,Medium
+57,Male,Credit Card,40,13880,Yes,Yes,High
+33,Female,Net Banking,45,27484,Yes,Yes,Low
+30,Male,UPI,96,45133,Yes,Yes,Low
+59,Male,Debit Card,62,8625,Yes,No,Low
+47,Male,Credit Card,93,36559,Yes,No,Medium
+36,Male,Debit Card,58,4533,No,No,Medium
+34,Female,Debit Card,67,38373,No,Yes,High
+36,Female,Credit Card,56,17587,No,No,Medium
+45,Female,Debit Card,40,41401,Yes,Yes,Medium
+43,Male,Credit Card,98,6204,Yes,Yes,Low
+54,Female,Debit Card,40,8348,No,Yes,Low
+43,Male,Credit Card,91,22092,No,Yes,Low
+40,Female,UPI,77,46243,No,Yes,Low
+26,Female,Net Banking,33,7424,Yes,Yes,Low
+29,Female,Credit Card,6,27708,No,No,Low
+18,Male,Credit Card,88,20114,No,Yes,Low
+18,Female,Net Banking,19,988,Yes,No,High
+64,Female,Credit Card,80,40382,No,No,High
+51,Male,Credit Card,40,26423,Yes,Yes,High
+49,Female,Debit Card,92,49008,Yes,Yes,High
+42,Male,Net Banking,97,36441,Yes,Yes,Low
+57,Female,UPI,59,29665,No,No,High
+62,Male,Credit Card,59,2167,No,Yes,Low
+18,Male,Net Banking,48,26713,Yes,No,High
+33,Female,Debit Card,41,4614,No,Yes,Medium
+56,Male,UPI,13,36821,No,Yes,High
+22,Male,Net Banking,45,8261,No,No,High
+39,Male,UPI,89,31616,No,No,Low
+46,Male,UPI,53,34268,Yes,Yes,High
+20,Male,UPI,42,48906,No,No,Medium
+29,Male,Credit Card,63,25926,Yes,No,Low
+43,Female,Credit Card,27,18272,Yes,No,Low
+33,Male,Debit Card,38,38718,No,No,High
+54,Male,Debit Card,60,4212,Yes,No,Low
+39,Female,Net Banking,7,1867,No,Yes,Low
+46,Female,Debit Card,5,41457,No,Yes,Low
+31,Female,UPI,45,42281,Yes,No,Low
+45,Female,UPI,58,26700,Yes,Yes,Low
+22,Female,Credit Card,31,4226,Yes,Yes,Low
+64,Female,UPI,23,24116,Yes,No,Medium
+47,Female,Net Banking,42,28223,No,Yes,High
+63,Male,UPI,10,38074,No,No,Medium
+22,Male,UPI,32,35458,No,No,Low
+29,Female,Net Banking,53,9608,Yes,Yes,Low
+33,Male,Debit Card,30,12678,Yes,No,High
+43,Male,Debit Card,39,36143,Yes,No,Medium
+43,Male,Net Banking,31,31824,No,No,High
+38,Female,Credit Card,82,38860,Yes,No,Medium
+56,Female,UPI,2,18324,No,No,Low
+53,Male,Net Banking,78,45860,Yes,Yes,High
+50,Female,UPI,77,9427,No,Yes,High
+47,Male,Credit Card,93,28644,No,No,Low
+54,Male,UPI,12,31510,Yes,No,High
+40,Male,Net Banking,39,22943,Yes,Yes,Medium
+27,Male,UPI,66,14937,No,No,Medium
+22,Female,Debit Card,96,44798,No,Yes,Medium
+53,Female,Credit Card,13,40278,Yes,No,Medium
+51,Female,Credit Card,46,11707,Yes,No,Low
+48,Male,Credit Card,27,26037,No,No,High
+27,Female,Net Banking,17,36257,Yes,No,Medium
+36,Male,Credit Card,95,12540,No,No,Low
+49,Female,Debit Card,98,42486,No,No,High
+18,Male,Net Banking,60,23112,Yes,No,High
+22,Male,Debit Card,64,28941,Yes,Yes,Low
+62,Male,UPI,88,6971,Yes,Yes,Low
+21,Female,UPI,35,36131,Yes,Yes,Medium
+33,Female,UPI,70,43961,Yes,No,High
+41,Female,UPI,83,27023,No,No,High
+33,Female,Debit Card,30,31848,No,No,Low
+19,Male,Net Banking,71,1677,Yes,No,High
+45,Female,Net Banking,74,5260,Yes,No,Medium
+49,Female,Credit Card,96,33279,Yes,No,High
+44,Male,Debit Card,98,22136,No,No,Low
+37,Male,UPI,63,16853,Yes,Yes,Low
+41,Male,Debit Card,28,12056,Yes,No,Medium
+29,Female,Credit Card,60,28098,No,Yes,Medium
+52,Male,Credit Card,79,12063,No,Yes,High
+50,Male,Debit Card,94,47319,Yes,No,High
